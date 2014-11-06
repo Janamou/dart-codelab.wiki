@@ -156,7 +156,7 @@ The list takes all its children and deletes them.
 
 Run the app and test the delete all button.
 
-## Step 4 - Delete for the selected note
+## Step 4 - Delete selected note
 
 Now we add delete button for every note which deletes the selected note.
 
