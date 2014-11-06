@@ -13,6 +13,8 @@ Download the prepared project from Github and open it in Dart editor. We prepare
 
 Project is divided into steps according to this Code Lab. Try to run the application from step_06 and see how it works.
 
+![Notes application](https://github.com/Janamou/dart-codelab/blob/master/notes_app.png)
+
 ## Step 1 - Empty project
 Start in step_01. This is basic project with HTML template and styles and only “Hello World!” in Dart code. 
 
