@@ -16,9 +16,9 @@ Project is divided into steps according to this Code Lab. Try to run the applica
 ![Notes application](https://github.com/Janamou/dart-codelab/blob/master/notes_app.png)
 
 ## Step 1 - Empty project
-Start in _step_01/_. This is basic project with HTML template and styles and only “Hello World!” in Dart code. 
+Start in _step_01/_. This is a basic project with HTML template and styles and only printing of “Hello World!” in Dart code. 
 
-We update this step with functionality and at the end we will have nice Note application.
+We update this step with functionality and at the end we will have nice notes application.
 
 ## Step 2 - Adding note
 In this step we add the functionality of adding new note. At the beginning we add input form and we watch changes in its value. Then we take the new value and create the note from it as new `LI` element appended to the `UL` list.
@@ -38,13 +38,13 @@ Body part of the HTML (file _dart_codelab.html_) looks like:
 </div>
 ```
 
-Add this input into div with class `panel-body` instead of comment `<!-- Here will be input form -->`:
+Add this `input` into `div` with class `panel-body` instead of comment `<!-- Here will be input form -->`:
 
 ```html
 <input type="text" id="note_add_input" class="form-control" placeholder="Enter note"/>
 ```
 
-To watch changes on the input in Dart you have to get the input form in the code and set listener to it. We also need import of the library `dart:html` because we work with DOM. Add this to top of your _.dart_ file:
+To watch changes on the `input` in Dart you have to retrieve the `input` in the code and set listener to it. We also need import of the library `dart:html` because we work with DOM. Add this to top of your _.dart_ file:
 
 ```dart
 import 'dart:html';
