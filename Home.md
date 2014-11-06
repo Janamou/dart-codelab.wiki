@@ -1,4 +1,4 @@
-# Notes Application
+# Notes Application Code Lab
 
 The goal of this code lab is to create note-taking application in **Dart**. We create simple application which can add notes, delete selected note or all notes in the list and we also try local storage to save the notes into the browser.
 
