@@ -44,13 +44,13 @@ Add this `input` into `div` with class `panel-body` instead of comment `<!-- Her
 <input type="text" id="note_add_input" class="form-control" placeholder="Enter note"/>
 ```
 
-To watch changes on the `input` in Dart you have to retrieve the `input` in the code and set listener to it. We also need import of the library `dart:html` because we work with DOM. Add this to top of your _.dart_ file:
+To watch changes on the `input` in Dart you have to retrieve the `input` in the code and set listener to it. We also need import of the library `dart:html` because we work with DOM. Add this to the top of your _.dart_ file:
 
 ```dart
 import 'dart:html';
 ```
 
-Retrieve your input from HTML and set _on change listener_ to it. Save it into the variable outside of the method because we work with the input also later. Your code looks like like: 
+Retrieve your `input` from HTML and set _on change listener_ to it. Save it into the variable outside of the method because we also work with the `input` later. Your code looks like like: 
 
 ```dart
 import 'dart:html';
@@ -63,7 +63,7 @@ void main() {
 }
 ```
 
-Now we need to implement `createNote()` method which is called when input changes. In this method we want to get the value from input and if is it not empty (we do not want to have empty notes), we create new note. We also create new method `addNote()` with parameter of the note text for creating of new note:
+Now we need to implement `createNote()` method which is called when `input` changes. In this method we want to get the value from `input` and if it is not empty (we don't want to have empty notes), we create new note. We also create new method `addNote()` with parameter of the note text used for creating of new note:
 
 ```dart
 void createNote(Event event) {
@@ -80,7 +80,7 @@ Before we implement the `addNote()` method it is needed to add `UL` element wher
 <ul id="notes_wrapper"></ul>
 ```
 
-Implement the `addNote()` method. Here you create new `LI` element with text of the note and append it to the new `UL` element with id `notes_wrapper`. Before we can start, we have to also retrieve the notes_wrapper in the `main()` function and save it to variable for later use. Add this to `main()`:
+Implement the `addNote()` method. Here you create new `LI` element with text of the note and append it to the new `UL` element with id `notes_wrapper`. Before we can start, we have to also retrieve the `notes_wrapper` in the `main()` function and save it to variable for later use. Add this to `main()`:
 
 ```dart
 notesWrapper = querySelector("#notes_wrapper");
@@ -102,7 +102,7 @@ void addNote(String noteText) {
 }
 ```
 
-When we run the app, we see that the app has small problem. When we create the new note we don't reset the form so there is still old value written. We fix this with resetting the value of input. And also we extract the creating of the new `LI` element into new method called  `addNoteElement()` to make it more clean. The `addNote()` looks like:
+When we run the app, we see that the app has small problem. When we create the new note we don't reset the form so there is still old value written. We fix this resetting the value of input. And also we extract the creating of the new `LI` element into new method called  `addNoteElement()` to make it more clean. The `addNote()` looks like:
 
 ```dart
 void addNote(String noteText) {  
@@ -186,7 +186,7 @@ void addDeleteNoteButton(LIElement note) {
 }
 ```
 
-Implement the method `deleteNote()` which is called when the delete button is clicked. We need to delete the note `LI` element when the on click on button in it is called. How to get to it? Because the `LI` element is direct parent of the button, we can get there through calling .parent. `deleteButton()` method looks like this:
+Implement the method `deleteNote()` which is called when the delete button is clicked. We need to delete the note `LI` element when the on click on button in it is called. How to get to it? Because the `LI` element is direct parent of the button, we can get it through calling .parent. `deleteButton()` method looks like this:
 
 ```dart
 void deleteNote(Event event) {
@@ -390,4 +390,6 @@ void main() {
 Run the app, add some notes and try to refresh browser.
 
 ## Step 7 - Compile to JavaScript
-Run pub build to generate JavaScript files.
+Run `pub build` to generate JavaScript files and open the application from generated files. 
+
+See how it works.
