@@ -390,6 +390,6 @@ void main() {
 Run the app, add some notes and try to refresh browser.
 
 ## Step 7 - Compile to JavaScript
-Run `pub build` to generate JavaScript files and open the application from generated files. 
+Run `pub build` from command line to generate JavaScript files and open the application from generated files. 
 
 See how it works.
